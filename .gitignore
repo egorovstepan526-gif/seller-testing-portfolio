@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!NOTICE.md
+!assets/
+!assets/*.png
